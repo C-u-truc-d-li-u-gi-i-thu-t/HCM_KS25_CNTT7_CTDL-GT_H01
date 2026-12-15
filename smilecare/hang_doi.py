@@ -72,4 +72,31 @@ class LinkedQueue:
         """PHA 2 (Mục 4.6). Bệnh nhân có mã hồ sơ value rời hàng: bỏ node đầu tiên có giá trị value.
         Có thì trả True, không có thì trả False và hàng giữ nguyên."""
         # PHA_2
-        pass
+        current = self.head
+        previous = None
+
+        # Tìm node đầu tiên có giá trị cần xóa
+        while current is not None:
+            if current.value == value:
+
+                # Trường hợp xóa node đầu hàng
+                if previous is None:
+                    self.head = current.next
+                else:
+                    # Trường hợp xóa node giữa hoặc cuối
+                    previous.next = current.next
+
+                # Nếu xóa node cuối thì cập nhật tail
+                if current == self.tail:
+                    self.tail = previous
+
+                # Cập nhật số lượng phần tử
+                self._size -= 1
+
+                return True
+
+            previous = current
+            current = current.next
+
+        # Không tìm thấy bệnh nhân
+        return False

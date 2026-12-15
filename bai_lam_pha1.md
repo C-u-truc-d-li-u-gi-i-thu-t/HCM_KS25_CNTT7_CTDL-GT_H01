@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:** Hứa Xuân Thiên
 - **Lớp:** HCM_K25_CNTT7
-- **Link repository:** 
+- **Link repository:** https://github.com/C-u-truc-d-li-u-gi-i-thu-t/HCM_KS25_CNTT7_CTDL-GT_H01
 - **Hệ điều hành (Windows/macOS):** Window
 - **Phiên bản Python (gõ `python --version`):** Python 3.12.4
 
